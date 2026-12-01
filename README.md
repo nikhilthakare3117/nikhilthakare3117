@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Nikhil Thakare 👋
 
-<!--
-**nikhilthakare3117/nikhilthakare3117** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
+- I am currently pursuing Master of Computer Applications (MCA).
+- I have a background in Computer Applications.
+- Interested in Software Development and emerging technologies.
+- Always learning and improving my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+- HTML
+- CSS
+- JavaScript
+- MySQL
+
+## 📚 Currently Learning
+- Java
+- Python
+- React.js
+- Node.js
+- Artificial Intelligence & Machine Learning
+- Cloud Computing
+
+## 🎯 Career Interests
+- Software Development
+- Full Stack Development
+- AI & Machine Learning
+- Cloud Computing
+
+## 🤝 Connect With Me
+- LinkedIn: Add your LinkedIn profile URL here
+
+---
+⭐ Thanks for visiting my profile!
