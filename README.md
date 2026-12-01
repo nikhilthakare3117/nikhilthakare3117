@@ -17,8 +17,6 @@
 ## 📚 Currently Learning
 - Java
 - Python
-- React.js
-- Node.js
 - Artificial Intelligence & Machine Learning
 - Cloud Computing
 
